@@ -1,0 +1,16 @@
+# 사진과 분석 결과 (개인정보)
+/input/
+/outputs/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.heif
+*.pdf
+
+# 내려받는 모델
+/models/
+
+__pycache__/
+.venv/
